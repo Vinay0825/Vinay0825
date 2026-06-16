@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Vinay Gupta 👋
 
-<!--
-**Vinay0825/Vinay0825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack web & Android developer.  
+Building Practical and Technical Products.
 
-Here are some ideas to get you started:
+🎓 CSE (Data Science) · LTCE Mumbai · 2028  
+📍 Mumbai, India  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Stack**  
+`Java` `Android` `React` `Node.js` `Express` `MongoDB` `Firebase`
+
+---
