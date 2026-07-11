@@ -1,6 +1,6 @@
 ### Hi, I'm Vinay Gupta 👋
 
-Full-stack web & Android developer.  
+A Versatile Full-stack web & Android developer.  
 Building Practical and Technical Products.
 
 🎓 CSE (Data Science) · LTCE Mumbai · 2028  
